@@ -69,6 +69,6 @@
         "name": "강의구",
         "password": "bee8f91236d1d037b6f2b667991a538972679e494ebdbb7644ab325f76d88f3a",
         "role": "member",
-        "approved": false
+        "approved": true
     }
 }
