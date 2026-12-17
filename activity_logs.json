@@ -579,5 +579,12 @@
         "name": "마스터 관리자",
         "action": "회원 승인",
         "details": "승인: river29"
+    },
+    {
+        "timestamp": "2026-12-17 16:41:29",
+        "username": "river29",
+        "name": "강의구",
+        "action": "로그인",
+        "details": "시스템 로그인 성공"
     }
 ]
