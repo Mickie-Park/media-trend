@@ -565,5 +565,12 @@
         "name": "강의구",
         "action": "회원가입 신청",
         "details": "아이디 'river29' 가입 신청"
+    },
+    {
+        "timestamp": "2026-12-17 16:17:21",
+        "username": "admin",
+        "name": "마스터 관리자",
+        "action": "로그인",
+        "details": "시스템 로그인 성공"
     }
 ]
